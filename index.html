@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pl">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Find Your Recipe</title>
+        <link rel="icon" type="image/x-icon" href="favicon.ico" />
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <div class="container">
+            <img id="logo" src="logo.png" alt="Logo" class="logo" onclick="window.location.reload()">
+            <div class="toolbar">
+                <input id="search" placeholder="Szukaj przepisu...">
+                <button onclick="drawOne()">🎲 Losuj 1</button>
+                <button onclick="drawThree()">🎲 Losuj 3</button>
+                <button onclick="generateShoppingList()">🛒 Lista zakupów</button>
+                <div class="sort_container">
+                    <label for="sort">Sortuj:</label>
+                    <select name="sort" id="sort" onchange="sortRecipes(this.value)">
+                        <option value="alphabetical">Alfabetycznie</option>
+                        <option value="newsest">Od Najnowszego</option>
+                    </select>
+                </div>
+            </div>
+            <div id="recipes" class="grid"></div>
+            <div id="shopping_list" class="shopping"></div>
+        <script src="app.js"></script>
+    </body>
+</html>
